@@ -1,6 +1,6 @@
 <?php
 $hoTen = "Nguyễn Thu Thủy";
-$mssv = "225002046";
+$msv = "225002046";
 $lop = "CNTT D2025B";
 ?>
 
@@ -16,7 +16,7 @@ $lop = "CNTT D2025B";
 
     <p>Họ tên: <?php echo $hoTen; ?></p>
 
-    <p>MSSV: <?php echo $mssv; ?></p>
+    <p>MSV: <?php echo $mssv; ?></p>
 
     <p>Lớp: <?php echo $lop; ?></p>
 
